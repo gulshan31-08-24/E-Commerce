@@ -29,7 +29,7 @@ app.use(express.json());
 
 app.use(
   cors({
-    origin: ["http://localhost:5173","https://easyshop-j844.onrender.com"],
+    origin: ["http://localhost:5173","https://e-commerce-frontend-gjha.onrender.com"],
     methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true, 
   })
